@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Destek
+    url: mailto:rafyadestek@gmail.com
+    about: Sorularını ve destek taleplerini e-posta ile iletebilirsin.
+  - name: Rafya web sitesi
+    url: https://rafya.sefameert.net
+    about: Sürüm bilgileri, duyurular ve indirme bağlantıları.
+  - name: Güvenlik açığı
+    url: mailto:rafyadestek@gmail.com
+    about: Güvenlik sorunlarını herkese açık issue yerine e-posta ile bildir.

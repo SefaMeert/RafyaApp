@@ -1,0 +1,54 @@
+name: Hata bildirimi
+description: Rafya'da karşılaştığın bir sorunu bildir
+title: "[Hata] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Teşekkürler! Lütfen sorunu olabildiğince net anlat.
+        Güvenlik açıkları için lütfen SECURITY.md dosyasındaki e-posta kanalını kullan.
+  - type: input
+    id: version
+    attributes:
+      label: Rafya sürümü
+      description: Ayarlar > Hakkında bölümündeki versionName ve versionCode
+      placeholder: "0.7.5-dev (56)"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Cihaz ve Android sürümü
+      placeholder: "Örn. Samsung Galaxy S23, Android 15"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Sorunu yeniden üretme adımları
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Beklenen davranış
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Gerçekleşen davranış
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Ek bilgi
+      description: Ekran görüntüsü, log veya başka ayrıntılar
+    validations:
+      required: false

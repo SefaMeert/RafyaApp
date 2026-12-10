@@ -1,0 +1,24 @@
+name: Özellik önerisi
+description: Rafya için yeni bir fikir veya iyileştirme öner
+title: "[Öneri] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Hangi sorun veya ihtiyaç?
+      description: Önerinin hangi kullanım sorununu çözeceğini anlat.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Önerilen çözüm
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatifler
+    validations:
+      required: false
