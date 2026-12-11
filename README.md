@@ -26,6 +26,6 @@ APK'lar yalnızca resmî kanallardan indirilmelidir.
 Bu depo kullanıcıya dönük duyurular, değişiklik günlüğü ve yasal belgeler için kullanılır. Uygulama kaynak kodu, özel geliştirme geçmişi veya yapılandırma dosyaları burada bulunmaz.
 
 - [Değişiklik günlüğü](CHANGELOG.md)
-- [Gizlilik politikası](PRIVACY.md)
+- [Gizlilik politikası](https://rafya.sefameert.net/gizlilik/)
 - [Güvenlik](SECURITY.md)
-- [Kullanım koşulları](TERMS.md)
+- [Kullanım koşulları](https://rafya.sefameert.net/kullanim-kosullari/)
